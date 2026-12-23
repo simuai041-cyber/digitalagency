@@ -12,7 +12,7 @@ export default function Blog(){
         
             useEffect(() => {
         
-                fetch("http://localhost:5000/api/viewblog")
+                fetch("https://digitalagency-backend.onrender.com/api/viewblog")
                     .then(res => res.json())
                     .then(data => setitems(data))
                     .catch(err => console.log(err));
