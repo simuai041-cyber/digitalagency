@@ -9,7 +9,7 @@ import Layout from './pages/Layout';
 import Contact from './pages/Contact';
 import About from './pages/About';
 import Team from './pages/Team';
-import Admin from './admin/admin';
+import Admin from './Admin/admin';
 
 import Dashboard from './Admin/Dashboard';
 import AdminLayout from './Admin/AdminLayout';
