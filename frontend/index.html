@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>myapp</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script src="https://code.jquery.com/jquery-3.8.0.min.js" integrity="sha256-Qsm+tn0R947bY3ltDZv7B00PwaILR61y/Lf7Dz3Gpv4=" crossorigin="anonymous"></script>
+    <script type="module" src="/src/main.jsx"></script>
+<script>
+  $(document).ready(function () {
+    $('.header').each(function () {
+      const target = parseInt($(this).text(), 10);
+      $(this)
+        .prop('Counter', 0)
+        .animate(
+          { Counter: target },
+          {
+            duration: 3500,
+            easing: 'swing',
+            step: function (now) {
+              $(this).text(Math.ceil(now));
+            }
+          }
+        );
+    });
+  });
+</script>
+  </body>
+</html>

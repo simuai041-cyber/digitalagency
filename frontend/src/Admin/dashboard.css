@@ -1,0 +1,42 @@
+
+/* DASHBOARD CARD LINKS */
+
+.dashboard-card-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* DASHBOARD CARDS */
+
+.dashboard .dashboard-card {
+    cursor: pointer;
+    border: 1px solid #e5e7eb;
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+.dashboard .dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(31, 41, 55, 0.10);
+    border-color: #c4b5fd;
+}
+
+/* REMOVE LINK COLOR */
+
+.dashboard-card-link:hover {
+    color: inherit;
+}
+
+/* RESPONSIVE DASHBOARD */
+
+@media (max-width: 600px) {
+    .dashboard {
+        padding: 18px;
+    }
+
+    .dashboard h1 {
+        font-size: 30px;
+    }
+}

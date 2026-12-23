@@ -1,0 +1,97 @@
+
+.add-service-container {
+    padding: 25px;
+    background: #f5f6fa;
+    min-height: 100vh;
+}
+
+.add-service-heading {
+    margin-bottom: 25px;
+}
+
+.add-service-heading h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #012970;
+    margin-bottom: 5px;
+}
+
+.add-service-heading p {
+    color: #6c757d;
+    margin: 0;
+}
+
+/* FORM CARD */
+
+.add-service-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 750px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e9edf3;
+}
+
+/* FORM GROUP */
+
+.service-form-group {
+    margin-bottom: 20px;
+}
+
+.service-form-group label {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    color: #012970;
+    margin-bottom: 8px;
+}
+
+.service-form-group .form-control {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #dce1e8;
+    border-radius: 7px;
+    font-size: 14px;
+    background: #ffffff;
+    color: #333;
+}
+
+.service-form-group .form-control:focus {
+    border-color: #4154f1;
+    box-shadow: 0 0 0 3px rgba(65, 84, 241, 0.1);
+    outline: none;
+}
+
+.service-form-group textarea {
+    resize: vertical;
+}
+
+/* BUTTON */
+
+.add-service-btn {
+    background: #4154f1;
+    color: white;
+    border: none;
+    padding: 11px 25px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-service-btn:hover {
+    background: #012970;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 576px) {
+    .add-service-container {
+        padding: 15px;
+    }
+
+    .add-service-card {
+        padding: 20px;
+    }
+}

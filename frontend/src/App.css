@@ -1,0 +1,765 @@
+.header{
+    font-size: 40px;
+    color: blueviolet  ;
+}
+.discover{
+    color: rgb(106, 106, 209);
+       animation: textFromLeft 1.2s ease-in-out forwards;
+}
+
+
+.background{
+    background-color: rgb(2, 2, 44);
+}
+.color{
+    color: rgb(79, 3, 151);
+}
+.icon{
+    color: aliceblue;
+    background-color: rgb(3, 32, 95);
+    font-size: 35px; 
+    
+}
+.textcolor{
+    color: aliceblue;
+}
+.para{
+    background-color: rgb(4, 1, 31);
+  
+}
+
+.para1{
+     font-size: 40px;
+    color: aliceblue;
+    
+}
+.para2{
+     font-size: 17px;
+    color: rgb(205, 209, 212);
+}
+.heading{
+font-family:Univers ;
+}
+.portfolio{
+color: aliceblue;
+font-weight: bold; 
+margin-top:90px !important; 
+font-family: Sitka Small;  
+}
+
+.image-props{
+    overflow: hidden;
+    object-fit: cover;
+    display: block;
+      width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.props-designs{
+color: #5342ec;
+background-color: #171742;
+}
+
+.text-colors{
+    color: rgb(195, 198, 201);
+}
+
+
+.para3{
+    color: rgb(179, 189, 197);
+}
+.image{
+    width: 300px;
+    height: 350px;
+    align-items: center;
+}   
+
+.bodycard{
+    background-color: rgb(6, 6, 63);  
+}
+
+
+
+.portfolio-card {
+    background-color: #151529;
+    border: 1px solid #292941;
+    overflow: hidden;
+    height: 100%;
+    width: 380px;
+
+    transition: transform 0.3s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+}
+
+.image-props {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.props-designs {
+    background-color: #211e55;
+    color: #6965ff;
+    border: none;
+    padding: 8px 14px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.text-colors {
+    color: #b5b5c8;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.tech-tags {
+    background-color: #222235;
+    color: #d1d1df;
+    border: 1px solid #36364b;
+    border-radius: 12px;
+    padding: 7px 13px;
+    font-size: 12px;
+}
+
+
+
+
+.image2{
+    height: 50px;
+}
+.image3{
+    height: 800px;
+    width: 650px;
+}
+.btn1{
+    
+    border-color: rgb(17, 4, 90);
+color: rgb(135, 167, 235);
+background-color: rgb(5, 1, 1);
+}
+.whyy{
+    color: aliceblue;
+}
+.imagebrand{
+    width: 200px;
+    
+    
+}
+.image5{
+    width: 100px;
+    height: 500px;
+}
+.img6{
+    width: 500px;
+    height: 400px;
+    margin: 98px;
+}
+.image7{
+    height: 500px;
+    width: 95%;
+     animation: meetingAnimation 0.1s ease-in-out;
+     border-radius: 30px;
+}
+.text{
+    color: aliceblue;
+}
+.book{
+    height: 400px;
+    width: 400%;
+}
+.TRANSFORM{
+    font-family:'Times New Roman', Times, serif;
+}
+.innovation{
+    
+    font-family:'Poppins', sans-serif;
+    color: rgb(184, 175, 206);
+    font-size: 20px;   
+}
+
+.innovative-para{
+    font-size: 17px;
+    color: #d2d2ee;
+}
+
+.text-design{
+
+    font-size: 17px;
+
+}
+.btn0{
+    border-color: rgb(111, 104, 153);
+color: rgb(135, 167, 235);
+background-color: rgb(9, 21, 58);
+font-weight: bold;
+}
+.btn2{
+    font-weight: bold;
+}
+.btn2{
+    background-color: rgba(91, 39, 177, 0.664);
+    color: aliceblue;
+
+}
+.font{
+    font-family: Arial Rounded MT;
+}
+.discoverbtn{
+     background-color: rgba(91, 39, 177, 0.664);
+    color: aliceblue;
+font-weight: bold;
+}
+.service{
+    color: rgb(162, 160, 168);
+     
+}
+.service-card{
+    color: white;
+    background: #131428;
+    border-radius: 20px;
+    padding: 40px 30px;
+    text-align: center;
+    position: relative;
+    height: 100%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border: 1px solid 
+color-mix(in srgb, #e8e7f7, transparent 92%);
+    transition: all 0.3s ease;
+}
+.service-icon {
+    width: 80px;
+    height: 80px;
+    font-size: 30px;
+    margin: 0 auto 25px;
+    background: linear-gradient(135deg, #524dd3, 
+color-mix(in srgb, #524dd3, #8b5cf6 30%));
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.service-badge {
+    position: absolute;
+    top: -10px;
+    right: 20px;
+    background: linear-gradient(135deg, #ff6b6b, #ff8e53);
+    color: #fff;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+}
+.service-link{
+    color: #524dd3;
+    text-decoration: none;
+}
+
+
+.imgmadam{
+height: 150px;
+width: 20;
+}
+.mr{
+    height: 200px;
+    width: 30%;
+    
+}
+.footer{
+    color: aliceblue;
+    background-color: rgb(10, 4, 26);
+}
+.madebootstrap{
+    color: rgb(114, 114, 192);
+}
+/* .box1{
+    border: -100px;
+    color: antiquewhite;
+    border-color: aliceblue;
+} */
+ #messageform div{
+    margin-bottom: 20px;
+ }
+ #messageform .form-control{
+    background: none;
+    color: white;
+ }
+ #messageform .form-control::placeholder{
+    color: white;
+ }
+.formbtn{
+    background: rgba(91, 39, 177, 0.664) !important;
+    border: 1px solid rgba(91, 39, 177, 0.664) !important;
+    color: aliceblue !important;
+font-weight: bold;
+border-radius: 15px !important;
+}
+.nav{
+    background-color: rgb(33, 14, 80) ;
+
+}
+#testimonials .card{
+    background: none;
+    color: white;
+    border: 1px solid rgb(106, 106, 209);
+}
+.getstarted{
+    background: rgba(103, 40, 206, 0.664) !important;
+    border: 1px solid rgba(91, 39, 177, 0.664) !important;
+    color: aliceblue !important;
+font-weight: bold;
+}
+.verified{
+    color: rgb(36, 199, 142);
+}
+.innovate{
+    color: rgba(135, 116, 165, 0.664) !important;
+    background-color: rgb(114, 114, 192,0.1);
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 4px;
+
+}
+  .email-card {
+            background-color: #141427;
+            border: 1px solid #25253f;
+            border-radius: 22px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            color: white;
+        }
+
+        .email-icon {
+            background-color: #1d1b42;
+            color: #6558ff;
+            width: 50px;
+            height: 50px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 23px;
+        }
+
+        .email-card h5 {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .email-card p {
+            margin-bottom: 8px;
+            color: #d2d2e3;
+            font-weight: bold;
+        }
+
+        .email-card small {
+            color: #9292a8;
+        }
+        .ready{
+            font-size: 40px;
+            color: white;
+        }
+        .sed{
+            color: white;
+        }
+        .badge{
+        background-color: #1e1e42;
+        margin-top: 25px;
+
+     
+
+}
+        .hour{
+            color: white;
+            margin-left: 70px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        .hour h3{
+            color: #5342e3;
+        }
+        .hour p{
+            color: rgb(179, 178, 178);
+            font-size: 12px;
+            word-spacing: 3px;
+        }
+        .connect{
+            font-size: 18px;
+            color: white;
+            text-align: center;
+            margin-top: 20px;
+            margin-left: 20px !important;
+        }
+        .contact-icons{
+            justify-content: center ;
+        }
+        .connect-icons{
+            text-align: center;
+            color:#5342e3;
+            margin-left: 20px;
+            background-color:#141427;
+            padding: 8px 12px;
+            border-radius: 12px;
+            border: 1px solid rgb(17, 4, 90);
+        }
+        .contact {
+            font-size: 40px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            color: white;
+        }
+        .necessary{
+            color: white;
+        }
+.swiper-pagination-bullet {
+background: #fff !important;
+
+}
+ .swiper-horizontal > .swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal {
+    bottom: -5px !important;
+   
+}
+.swiper{
+
+padding-bottom: 20px !important;
+margin-bottom: 20px !important;
+height: 120% !important;
+   
+}
+.designing{
+    
+    color: rgba(135, 70, 240, 0.664) !important;
+background-color: #bebec5;
+    
+    border-radius: 8px;
+    
+}
+.card-body{
+background-color: rgb(9, 21, 58);
+    color: #9475dd;
+}
+.projects{
+color: #d2d2e3;
+}
+.meeting{
+        height: 500px;
+    width: 100%;
+    object-fit: cover;
+   animation: meetingAnimation 1s ease-in-out;
+}
+
+
+
+@keyframes meetingAnimation {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.successful-meeting{
+    height: 250px;
+    width: 45%;
+    position: absolute;
+    object-fit: cover;
+    bottom: -10px;
+    left: -20px;
+    border: 5px solid rgb(194, 179, 179);
+    border-radius: 20px;
+     animation: meetingAnimation 1s ease-in-out;
+    
+    
+}
+.overlaydiv{
+    position: relative;
+    padding: 20px;
+    
+}
+.overlay-image{
+    position: absolute;
+}
+.connect{
+margin-left: 0px;
+}
+.buttonportfolio{
+      border-color: rgb(17, 4, 90);
+color: rgb(135, 167, 235);
+background-color: rgb(10, 0, 0);
+}
+.team{
+    color:rgb(192, 190, 190) ;
+}
+
+.leader{
+
+}
+.designations{
+    color: #6558ff;
+    margin-left: 120px;
+    font-weight: bold;
+}
+.propsname{
+    margin-left: 120px;
+}
+.props-para{
+    color: #d6d6da;
+}
+.icons{
+    color: white;
+    background-color: #282558;    
+
+}
+.popular{
+    background-color: rgb(231, 106, 68);
+    border-radius: 15px;
+    width: 150px;
+    margin-left:200px ;
+    margin-bottom: 10px;
+    position: absolute;
+    top: -12px;
+    font-weight: bold;
+    color: #fff;
+    
+}
+.pop-service{
+    position: relative;
+    border: 1px solid white;
+    border-radius: 30px;
+    text-align: center;
+    min-height: 300px;
+    background-color: rgb(4, 1, 31);
+}
+.palette{
+       background-color: #1d1b42;
+            color: #ffffff;
+            width: 60px;
+            height: 60px;
+            border-radius: 15px;
+            align-items: center;
+            font-size: 40px;
+            margin-left: 160px;
+            margin-top: 30px;
+            
+}
+.paint-icon{
+       background-color: #5342ec;
+            color: #ffffff;
+          border: 6px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            align-items: center;
+            font-size: 40px;
+            padding: 10px;
+            margin-top: 30px;
+               
+}
+.experience{
+    background-color: #141427;
+    padding: 30px;
+    width: 300px;
+}
+
+.rocket-icon{
+    background-color: #282558;
+            color: #ffffff;
+    
+            border-radius: 15px;
+            align-items: center;
+            font-size: 50px;
+            padding: 5px 10px;
+       
+}
+.innovative-para{
+    font-size: 17px;
+    color: #c1c1c7;
+}
+.Vp-marketing{
+    overflow: hidden;
+    object-fit: cover;
+    height: 100px;
+    
+}
+
+/* Main Register Page */
+.register-page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.35),
+        rgba(0, 0, 0, 0.35)
+    ), url("/images/bgform.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Welcome Section */
+.register-page > .row {
+    width: 100%;
+    max-width: 650px;
+    margin: 0;
+    padding: 15px 20px;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.register-page > .row h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    color: white;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+.register-page > .row p {
+    color: white;
+    font-size: 15px;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+}
+
+/* Registration Form */
+.register-page form {
+    width: 100%;
+    max-width: 650px;
+    background: rgba(255, 253, 249, 0.15);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+    padding: 35px 55px;
+    display: flex;
+    justify-content: center;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 12px;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.2);
+}
+
+.register-page form .row {
+    width: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Form Heading */
+.register-page form .row::before {
+    content: "Register Form";
+    display: block;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    color: white;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+/* Input Fields */
+.register-page form input {
+    width: 100%;
+    height: 50px;
+    padding: 0 18px;
+    margin-bottom: 12px;
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 5px;
+    outline: none;
+    background: rgba(255,255,255,0.75);
+    font-size: 14px;
+    color: #251d17;
+    transition: 0.3s;
+}
+
+.register-page form input::placeholder {
+    color: #555;
+}
+
+.register-page form input:focus {
+    border-color: #b48a3e;
+    background: rgba(255,255,255,0.95);
+    box-shadow: 0 0 5px rgba(180,138,62,0.4);
+}
+
+/* Register Button */
+.register-page form button {
+    width: 100%;
+    height: 48px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 5px;
+    background: #251d17;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.register-page form button:hover {
+    background: #b48a3e;
+}
+
+/* Login Text */
+.register-page .register-login-text {
+    text-align: center;
+    margin-top: 15px;
+    color: white;
+    font-size: 14px;
+}
+
+.register-page .register-login-text a {
+    color: #ffe0a3;
+    text-decoration: none;
+    margin-left: 5px;
+    font-weight: 600;
+}
+
+.register-page .register-login-text a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    .register-page {
+        padding: 20px 15px;
+    }
+
+    .register-page > .row h1 {
+        font-size: 30px;
+    }
+
+    .register-page form {
+        padding: 25px 22px;
+    }
+
+    .register-page form .row::before {
+        font-size: 28px;
+    }
+
+    .register-page form input {
+        height: 45px;
+    }
+}

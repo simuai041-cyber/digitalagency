@@ -1,0 +1,104 @@
+.aboutdigital{
+    background-color:rgb(94, 97, 194);
+    overflow:hidden;
+    
+    
+}
+.success{
+    color:rgb(157, 160, 231);
+    
+
+}
+
+.digitalsuccess{
+font-family:   digitalsuccess;
+}
+.trophy{
+    background-color: rgb(151, 119, 194);
+    color: rgb(75, 16, 124);
+    padding: 6px;
+    overflow: hidden;
+}
+
+.sucessbg{
+    background-color: rgb(222, 207, 238);
+    
+}
+
+.happymeeting {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    
+    margin-left: 50px;
+    margin-top: 60px;
+    margin-bottom: 40px;
+
+
+
+
+    border-radius: 25px;
+    border: 2px solid #b99cf0;
+
+    box-shadow:
+        0 10px 30px rgba(118, 43, 255, 0.20);
+
+    transition: all 0.4s ease;
+}
+
+.happymeeting:hover {
+    transform: translateY(-5px);
+    box-shadow:
+        0 15px 35px rgba(118, 43, 255, 0.35);
+}
+.our-story{
+    color: rgb(253, 253, 253);
+    
+    margin-left: 110px;
+    margin-top: 60px !important;
+    
+}
+.our-story p{
+    align-items: center;
+    text-align: justify;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 19px;
+}
+.our-story h1{
+    font-family: jost;
+    position: relative;
+}
+
+.together{
+    color: rgb(191, 192, 245);
+    font-family: jost;
+    position: relative;
+    
+
+
+}
+.page-ending-line {
+    width: 45%;
+    margin-left: 680px;
+    height: 3px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #762BFF,
+        #A855F7,
+        #E9D5FF,
+        #A855F7,
+        #762BFF,
+        transparent
+    );
+
+    box-shadow:
+        0 0 10px #762BFF,
+        0 0 20px #A855F7,
+        0 0 35px rgba(168, 85, 247, 0.6);
+}
+.story{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 25px;
+    background-color: #762BFF;
+}

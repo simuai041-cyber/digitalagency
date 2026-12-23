@@ -1,0 +1,26 @@
+.title{
+    color: rgb(95, 77, 177);
+}
+.details{
+    color: rgb(255, 255, 255);
+    font-family: Tribune;
+}
+.description{
+    font-family: Tahoma;
+    font-size: 17px;
+}
+.page-ending-line {
+     width: 85%;
+    height: 2px;
+    margin: 45px auto 35px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #762BFF,
+        #A855F7,
+        #762BFF,
+        transparent
+    );
+    box-shadow: 0 0 8px rgba(118, 43, 255, 0.5);
+    border: none;
+}
