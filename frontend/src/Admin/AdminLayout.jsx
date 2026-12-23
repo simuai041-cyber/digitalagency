@@ -1,7 +1,7 @@
 
 import React, { useState } from "react";
 import { Outlet, Link } from "react-router-dom";
-import "./Dashboard.css";
+import "./dashboard.css";
 import "./adminlayout.css";
 import { useAuth } from "../AuthProvider";
 
