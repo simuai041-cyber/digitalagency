@@ -40,3 +40,17 @@
         font-size: 30px;
     }
 }
+.dashboard .cards {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 20px !important;
+    background: red !important;
+    padding: 20px !important;
+}
+
+.dashboard .dashboard-card {
+    background: white !important;
+    border: 2px solid purple !important;
+    padding: 25px !important;
+    border-radius: 15px !important;
+}
