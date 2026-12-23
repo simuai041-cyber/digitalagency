@@ -11,7 +11,7 @@ export default function BlogDetails(){
         
             useEffect(() => {
         
-                fetch(`http://localhost:5000/api/viewBlogById/${blogid}`)
+                fetch(`https://digitalagency-backend.onrender.com/api/viewBlogById/${blogid}`)
                     .then(res => res.json())
                     .then(data => setitems(data))
                     .catch(err => console.log(err));

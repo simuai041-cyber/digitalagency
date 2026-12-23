@@ -16,7 +16,7 @@ export default function ServiceDetails() {
         const getService = async () => {
             try {
                 const response = await fetch(
-                    `http://localhost:5000/api/viewService/${id}`
+                    `https://digitalagency-backend.onrender.com/api/viewService/${id}`
                 );
 
                 const data = await response.json();

@@ -20,7 +20,7 @@ export default function Contact()
         e.preventDefault()
         console.log(formdata)
         try {
-            const response=await fetch("http://localhost:5000/api/insertcontact",{
+            const response=await fetch("https://digitalagency-backend.onrender.com/api/insertcontact",{
                 headers:{'content-type':'application/json'},
                 method:"POST",
                 body:JSON.stringify(formdata)

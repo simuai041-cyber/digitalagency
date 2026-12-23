@@ -23,7 +23,7 @@ export default function ViewService() {
 
         try {
             const response = await fetch(
-                "http://localhost:5000/api/viewService"
+                "https://digitalagency-backend.onrender.com/api/viewService"
             );
 
             const data = await response.json();
@@ -57,7 +57,7 @@ export default function ViewService() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/deleteService/${id}`,
+                `https://digitalagency-backend.onrender.com/api/deleteService/${id}`,
                 {
                     method: "DELETE"
                 }
@@ -136,7 +136,7 @@ export default function ViewService() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/updateService/${id}`,
+                `https://digitalagency-backend.onrender.com/api/updateService/${id}`,
                 {
                     method: "PUT",
 

@@ -109,7 +109,7 @@ export default function ViewBlog() {
         try {
 
             const response = await fetch(
-                "http://localhost:5000/api/updateBlog/"+editId,
+                "https://digitalagency-backend.onrender.com/api/updateBlog/"+editId,
                 {
                     headers: {
                         "Content-Type": "application/json"
@@ -157,7 +157,7 @@ export default function ViewBlog() {
     // Fetch feedback
     useEffect(() => {
 
-        fetch("http://localhost:5000/api/viewblog")
+        fetch("https://digitalagency-backend.onrender.com/api/viewblog")
             .then(res => res.json())
             .then(result => setitems(result))
             .catch(err => console.log(err));
@@ -186,7 +186,7 @@ const handleDelete=async(blogid)=>{
     if(!window.confirm("Do You Want To Delete This Blog"))
         return
     try{ 
-        const res=await fetch("http://localhost:5000/api/deleteBlog/"+blogid,{
+        const res=await fetch("https://digitalagency-backend.onrender.com/api/deleteBlog/"+blogid,{
             method:"delete"
         })
         const result=await res.json()

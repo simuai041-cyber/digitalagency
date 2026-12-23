@@ -89,7 +89,7 @@ export default function AddBlog() {
         try {
 
             const response = await fetch(
-                "http://localhost:5000/api/addBlog",
+                "https://digitalagency-backend.onrender.com/api/addBlog",
                 {
                     headers: {
                         "Content-Type": "application/json"

@@ -21,7 +21,7 @@ function Dashboard() {
         try {
 
             const response = await fetch(
-                "http://localhost:5000/api/dashboard/stats"
+                "https://digitalagency-backend.onrender.com/api/dashboard/stats"
             );
 
             if (!response.ok) {

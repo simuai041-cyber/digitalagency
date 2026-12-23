@@ -38,7 +38,7 @@ export default function Signup() {
             setLoading(true);
 
             const response = await fetch(
-                "http://localhost:5000/api/Signup",
+                "https://digitalagency-backend.onrender.com/api/Signup",
                 {
                     method: "POST",
                     headers: {

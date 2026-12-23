@@ -101,7 +101,7 @@ export default function AddService() {
             setLoading(true);
 
             const response = await fetch(
-                "http://localhost:5000/api/AddService",
+                "https://digitalagency-backend.onrender.com/api/AddService",
                 {
                     method: "POST",
                     headers: {

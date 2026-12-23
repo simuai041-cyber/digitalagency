@@ -9,7 +9,7 @@ export default function ViewServices() {
     const getServices = async () => {
         try {
             const response = await fetch(
-                "http://localhost:5000/api/viewServices"
+                "https://digitalagency-backend.onrender.com/api/viewServices"
             );
 
             const data = await response.json();
