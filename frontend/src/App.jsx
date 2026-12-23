@@ -11,7 +11,7 @@ import About from './pages/About';
 import Team from './pages/Team';
 import Admin from './Admin/admin';
 
-import Dashboard from './Admin/Dashboard';
+import Dashboard from './Admin/dashboard';
 import AdminLayout from './Admin/AdminLayout';
 import Messages from './Admin/Messages';
 import AddBlog from './Admin/AddBlog';
